@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/ecommerce/static/css/main.ad43c452.css",
-    "main.js": "/ecommerce/static/js/main.0b261a45.js",
+    "main.js": "/ecommerce/static/js/main.a205c4f4.js",
     "static/js/453.54292a4b.chunk.js": "/ecommerce/static/js/453.54292a4b.chunk.js",
     "static/media/banner_kids.png": "/ecommerce/static/media/banner_kids.dee28102d31d7665e9a4.png",
     "static/media/banner_women.png": "/ecommerce/static/media/banner_women.b533749ea299335363a4.png",
@@ -48,11 +48,11 @@
     "static/media/logo.svg": "/ecommerce/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
     "index.html": "/ecommerce/index.html",
     "main.ad43c452.css.map": "/ecommerce/static/css/main.ad43c452.css.map",
-    "main.0b261a45.js.map": "/ecommerce/static/js/main.0b261a45.js.map",
+    "main.a205c4f4.js.map": "/ecommerce/static/js/main.a205c4f4.js.map",
     "453.54292a4b.chunk.js.map": "/ecommerce/static/js/453.54292a4b.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.ad43c452.css",
-    "static/js/main.0b261a45.js"
+    "static/js/main.a205c4f4.js"
   ]
 }
